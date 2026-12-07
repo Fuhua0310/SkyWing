@@ -13,9 +13,3 @@
 到 [Releases](../../releases/latest) 下載 `SkyWing.zip`，解壓縮後執行 `SkyWing.exe`。
 
 設定存在 `%APPDATA%\SkyWing\config.json`，更新不會動到它。
-
-## 運作方式
-
-只用 `ReadProcessMemory` 讀遊戲記憶體，**不注入、不修改遊戲、不碰網路封包**。按鍵透過 SendInput 送出，所以遊戲必須在前景才會生效。
-
-完整原始碼附在發佈的資料夾裡（`原始碼/`），可以自行核對。
